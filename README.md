@@ -23,7 +23,7 @@ Casio ClassWiz-style scientific calculator with step-by-step solving and a noteb
 | Windows (x64) | `.zip` archive | [stepbystepld-windows-x64.zip](https://github.com/danicaju/stepbystepld-releases/releases/latest/download/stepbystepld-windows-x64.zip) |
 | macOS (Universal) | `.zip` archive | [stepbystepld-macos.zip](https://github.com/danicaju/stepbystepld-releases/releases/latest/download/stepbystepld-macos.zip) |
 | Linux (x64) | `.tar.gz` archive | [stepbystepld-linux-x64.tar.gz](https://github.com/danicaju/stepbystepld-releases/releases/latest/download/stepbystepld-linux-x64.tar.gz) |
-| Web (no install) | Browser | [Open web app](https://stepbystepld.danicaju.workers.dev/app/) |
+| Web (no install) | Browser | [Open web app](https://stepbystepld.pages.dev) |
 | Website | Official site | [stepbystepld.danicaju.workers.dev](https://stepbystepld.danicaju.workers.dev/) |
 | Android | Google Play | In closed testing |
 
